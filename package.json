@@ -1,0 +1,18 @@
+{
+  "name": "cinco-doc-extraction",
+  "version": "1.0.0",
+  "description": "AI document extraction for O&G revenue statements, pooling orders, spacing orders, and AFEs",
+  "main": "extract.js",
+  "scripts": {
+    "extract": "node extract.js"
+  },
+  "keywords": [],
+  "author": "Platform Energy",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "dotenv": "^17.3.1",
+    "pdf-to-img": "^5.0.0"
+  }
+}
